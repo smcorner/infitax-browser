@@ -1,0 +1,2 @@
+-keep class com.infitax.browser.rust.RustCore { *; }
+-dontwarn org.jsoup.**
